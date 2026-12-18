@@ -1,11 +1,11 @@
 ---
 name: modular-go
-description: Practical guidance for Go package design with minimal public APIs, single-responsibility boundaries, stateless-first flow, one-way state transitions, and orchestration-to-capability separation. Use when creating, refactoring, or reviewing Go architecture, package boundaries, interfaces, handlers, managers, builders, and execution flows.
+description: Practical guidance for Go (.go) package design with minimal public APIs, single-responsibility boundaries, stateless-first flow, one-way state transitions, and orchestration-to-capability separation. Use whenever creating, refactoring, or reviewing Go architecture, package boundaries, interfaces, gRPC or HTTP handlers, managers, builders, and execution flows.
 ---
 
 # modular-go
 
-Concise guidance for designing, refactoring, and reviewing Go packages—deciding boundaries, abstraction levels (local helper, `xxxutil`, manager, or builder), state lifecycles, and execution flows.
+Keep Go packages small, focused, and easy to evolve by choosing the right abstraction level (local helper, `xxxutil`, manager, or builder).
 
 ## Design Principles
 
@@ -19,12 +19,12 @@ Concise guidance for designing, refactoring, and reviewing Go packages—decidin
 
 ## Topics
 
-| Topic | Guidance | Reference |
-| --- | --- | --- |
-| Module Boundary | Expose minimal API and separate deep vs wide interfaces | [references/module-boundary.md](references/module-boundary.md) |
-| State Flow | Use stateless functions and one-shot state objects | [references/state-flow.md](references/state-flow.md) |
-| Orchestration | Use a single public executor and internal helpers | [references/orchestration.md](references/orchestration.md) |
-| gRPC Practices | Keep handlers as thin translators; isolate transport from domain | [references/grpc-practices.md](references/grpc-practices.md) |
-| Review Checklist | Run a fast architecture sanity check before merge | [references/review-checklist.md](references/review-checklist.md) |
+Read the matching reference below when designing or refactoring, and check [references/review-checklist.md](references/review-checklist.md) before merge:
 
-Read the matching reference topic when designing or refactoring, and check [references/review-checklist.md](references/review-checklist.md) before merge.
+| Topic | When to read | Reference |
+| --- | --- | --- |
+| Module Boundary | Narrowing package exports, choosing deep vs. wide interfaces, or deciding `xxxutil` and builders | [references/module-boundary.md](references/module-boundary.md) |
+| State Flow | Modeling stateless flows, one-way state transitions, `XXXManager` locking, or `context.Context` shutdown | [references/state-flow.md](references/state-flow.md) |
+| Orchestration | Structuring a single `Run`/`Execute` entry point, constructor wiring, and capability helpers | [references/orchestration.md](references/orchestration.md) |
+| gRPC Practices | Keeping gRPC handlers as thin translators, centralizing status mapping, and propagating RPC context | [references/grpc-practices.md](references/grpc-practices.md) |
+| Review Checklist | Running a fast architecture sanity check before merge | [references/review-checklist.md](references/review-checklist.md) |

@@ -3,6 +3,7 @@ urls:
   - https://github.com/octoenergy/public-conventions/blob/main/conventions/python.md
   - https://github.com/piglei/one-python-craftsman/blob/master/zh_CN/1-using-variables-well.md
   - https://github.com/piglei/one-python-craftsman/blob/master/zh_CN/2-if-else-block-secrets.md
+  - https://github.com/piglei/one-python-craftsman/blob/master/zh_CN/3-tips-on-numbers-and-strings.md
   - https://github.com/piglei/one-python-craftsman/blob/master/zh_CN/5-function-returning-tips.md
   - https://github.com/piglei/one-python-craftsman/blob/master/zh_CN/8-tips-on-decorators.md
 ---
