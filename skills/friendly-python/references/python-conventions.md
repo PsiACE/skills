@@ -28,7 +28,7 @@ If child modules are public, import them by explicit paths instead of building a
 - Keep return types stable; split functions instead of returning different shapes based on optional arguments (for example, `get_user_by_id` vs `get_active_users`).
 - Return an explicit result only for normal domain outcomes; represent failures with specific exceptions instead of error tuples or silent skips.
 - Flatten nested conditionals with early returns or raises, and extract complex predicates into named helpers.
-- Use singular nouns for classes and enums; name values by domain role, keep names bound to one type, and pass explicit mappings instead of `locals()` or `globals()`.
+- Use singular nouns for classes and enums; name values by domain role, replace repeated magic literals with named constants or enums, keep names bound to one type, and pass explicit mappings instead of `locals()` or `globals()`.
 - Prefix private modules, models, classes, methods, and attributes with `_`; give each public export one canonical import path with explicit re-exports (no wildcard imports). Use a trailing `_` only for a genuine name collision.
 - Use type annotations for types, docstrings for public contracts, and comments for non-obvious reasons.
 - Store simple values as attributes; reserve `@property` for computed values and descriptors for reusable field behavior.
