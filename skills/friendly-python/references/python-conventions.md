@@ -1,6 +1,10 @@
 ---
 urls:
   - https://github.com/octoenergy/public-conventions/blob/main/conventions/python.md
+  - https://github.com/piglei/one-python-craftsman/blob/master/zh_CN/1-using-variables-well.md
+  - https://github.com/piglei/one-python-craftsman/blob/master/zh_CN/2-if-else-block-secrets.md
+  - https://github.com/piglei/one-python-craftsman/blob/master/zh_CN/5-function-returning-tips.md
+  - https://github.com/piglei/one-python-craftsman/blob/master/zh_CN/8-tips-on-decorators.md
 ---
 
 # Explicit Python Conventions
@@ -29,10 +33,11 @@ a second API in `__init__.py`.
 - Declare expected parameters explicitly. Reserve `*args` and `**kwargs` for
   forwarding or compatibility requirements.
 - Prefer keyword-only parameters when positional meaning is unclear.
-- Return an explicit result only when it represents a normal domain outcome.
-  Represent failures with specific exceptions instead of silently skipping
-  unsuccessful work.
-- Use singular nouns for classes and enums. Name values by domain role.
+- Keep return types stable; split functions instead of returning different shapes based on optional arguments (for example, `get_user_by_id` vs `get_active_users`).
+- Return an explicit result only when it represents a normal domain outcome. Represent failures with specific exceptions instead of error tuples or silent skips.
+- Flatten nested conditionals with early returns or raises, and extract complex predicates into named helpers.
+- Use singular nouns for classes and enums. Name values by domain role, keep names bound to one type, and pass explicit mappings instead of `locals()` or `globals()`.
+- Preserve wrapped function metadata with `functools.wraps` in decorators.
 - Distinguish public and private members. Prefix private modules, models,
   classes, methods, and attributes with `_`.
 - Keep the public surface small and give each exported object one canonical
