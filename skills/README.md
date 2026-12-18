@@ -2,7 +2,7 @@
 
 This is the reading surface for a shared skill library by builders, for builders. 
 
-[This repo](https://github.com/psiace/skills) includes skills from me and my friends.The content comes from our own practice and selected public sources. Give them a try, read along, and enjoy the craft of building. 
+[This repo](https://github.com/psiace/skills) includes skills from me and my friends. The content comes from our own practice and selected public sources. Give them a try, read along, and enjoy the craft of building. 
 
 For repository setup and development workflow, see:
 https://github.com/psiace/skills#readme
