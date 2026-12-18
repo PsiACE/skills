@@ -5,7 +5,7 @@ description: Practical guidance for writing, refactoring, and reviewing friendly
 
 # friendly-python
 
-Concise guidance for writing, refactoring, and reviewing Python (`.py`) code, public APIs, and CLIs.
+Concise guidance for writing, refactoring, and reviewing Python (`.py`) code, public APIs, and CLIs. Prefer one obvious way and favor explicit intent over cleverness.
 
 ## Decision Order
 
@@ -23,7 +23,6 @@ Concise guidance for writing, refactoring, and reviewing Python (`.py`) code, pu
 
 | Topic | Guidance | Reference |
 | --- | --- | --- |
-| Principles | Correctness first, clarity next, performance last | [references/principles.md](references/principles.md) |
 | Error Handling | Narrow `try` blocks; catch specific exceptions; preserve context | [references/error-handling.md](references/error-handling.md) |
 | API Design | Defaults and a simple entry point; hide internal wiring | [references/api-design.md](references/api-design.md) |
 | Extension Architecture | Centralize extension points and change locations | [references/extension-architecture.md](references/extension-architecture.md) |

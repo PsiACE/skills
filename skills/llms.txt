@@ -19,7 +19,6 @@ This file is Markdown-first for clean parsing. For human-friendly reading, use t
 - [Extension architecture](https://raw.githubusercontent.com/psiace/skills/main/skills/friendly-python/references/extension-architecture.md): Plugin systems and extension points.
 - [OOP design](https://raw.githubusercontent.com/psiace/skills/main/skills/friendly-python/references/oop-design.md): Practical object modeling.
 - [Portability and Pythonic style](https://raw.githubusercontent.com/psiace/skills/main/skills/friendly-python/references/portability-pythonic.md): Cross-platform behavior and idioms.
-- [Principles](https://raw.githubusercontent.com/psiace/skills/main/skills/friendly-python/references/principles.md): Core principles and heuristics.
 - [Reuse and composition](https://raw.githubusercontent.com/psiace/skills/main/skills/friendly-python/references/reuse-composition.md): Composition-oriented design.
 - [Review checklist](https://raw.githubusercontent.com/psiace/skills/main/skills/friendly-python/references/review-checklist.md): Code review focus areas.
 
