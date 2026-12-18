@@ -5,13 +5,7 @@ description: Practical guidance for writing, refactoring, and reviewing fast, re
 
 # fast-rust
 
-Concise guidance for high-quality Rust engineering, balancing correctness, maintainability, and performance.
-
-## Purpose and Triggers
-
-- Writing new code, refactoring, reviewing, or designing public APIs/CLIs.
-- Rust or files with `.rs`.
-- Prefer clear boundaries, error semantics, and evolvability.
+Concise guidance for writing, refactoring, and reviewing Rust (`.rs`) code, public APIs, and CLIs—balancing clear boundaries, error semantics, evolvability, and performance.
 
 ## Decision Order
 
@@ -19,12 +13,6 @@ Concise guidance for high-quality Rust engineering, balancing correctness, maint
 2. Readability and maintainability
 3. Extensibility and evolution cost
 4. Performance and optimization
-
-## Workflow
-
-1. Locate the relevant topic below.
-2. Apply the guidance and examples.
-3. Read the reference if you need more detail.
 
 ## Topics
 
@@ -34,6 +22,4 @@ Concise guidance for high-quality Rust engineering, balancing correctness, maint
 | Compilation | Optimize build time and release performance with measured changes | [references/compilation-optimization.md](references/compilation-optimization.md) |
 | Type Exercise | Type-level exercise for expression engines and dispatch | [references/type-exercise.md](references/type-exercise.md) |
 
-## References
-
-- Each topic file lists source URLs in frontmatter `urls`.
+Read the matching topic reference above when more detail or examples are needed.
