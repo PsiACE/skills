@@ -13,37 +13,22 @@ nav:
   - Acknowledgements: ACKNOWLEDGEMENTS.md
   - Friendly Python:
       - Friendly Python: friendly-python/SKILL.md
-      - API Design: friendly-python/references/api-design.md
-      - CLI Argparse: friendly-python/references/cli-argparse.md
       - Error Handling: friendly-python/references/error-handling.md
+      - API Design: friendly-python/references/api-design.md
       - Extension Architecture: friendly-python/references/extension-architecture.md
       - OOP Design: friendly-python/references/oop-design.md
+      - Reuse & Composition: friendly-python/references/reuse-composition.md
       - Portability & Pythonic: friendly-python/references/portability-pythonic.md
       - Python Conventions: friendly-python/references/python-conventions.md
       - Testing: friendly-python/references/testing.md
       - Application Architecture: friendly-python/references/application-architecture.md
       - Kill AI Slop: friendly-python/references/kill-ai-slop.md
-      - Principles: friendly-python/references/principles.md
-      - Reuse & Composition: friendly-python/references/reuse-composition.md
+      - CLI Argparse: friendly-python/references/cli-argparse.md
       - Review Checklist: friendly-python/references/review-checklist.md
-  - Piglet:
-      - Piglet: piglet/SKILL.md
-      - Variables and Naming: piglet/references/variables-and-naming.md
-      - Branching and Conditions: piglet/references/if-else-and-branches.md
-      - Numbers, Strings, Containers: piglet/references/values-and-containers.md
-      - Functions and Returns: piglet/references/functions-and-returns.md
-      - Exception Handling: piglet/references/exceptions-handling.md
-      - Loops and Iteration: piglet/references/loops-and-iteration.md
-      - Decorators: piglet/references/decorators.md
-      - Imports and Dependencies: piglet/references/imports-and-structure.md
-      - Rules and File I/O: piglet/references/rules-and-file-io.md
-      - SOLID in Python: piglet/references/solid-python.md
-      - Edge Cases: piglet/references/edge-cases.md
-      - Walrus Operator: piglet/references/walrus-operator.md
   - Fast Rust:
       - Fast Rust: fast-rust/SKILL.md
-      - Compilation Optimization: fast-rust/references/compilation-optimization.md
       - Error Design: fast-rust/references/error-design.md
+      - Compilation Optimization: fast-rust/references/compilation-optimization.md
       - Type Exercise: fast-rust/references/type-exercise.md
   - Modular Go:
       - Modular Go: modular-go/SKILL.md

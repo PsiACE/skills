@@ -5,23 +5,13 @@ urls:
 
 # Error Design
 
-## Goals
-
-- Make error types express domain boundaries and caller responsibility.
-- Control error visibility to avoid leaking internal details.
-- Preserve diagnostic context for debugging and tracing.
-
 ## Guidance
 
-- Define error semantics and layers before choosing where to use `?`.
-- Map errors at boundaries instead of forwarding everything upward.
-- Treat public error enums as contracts; avoid frequent breaking changes.
-- Design stable tests and assertions for critical failure paths.
-- Design for two audiences: machines need flat, actionable kinds; humans need rich context.
-- Prefer error kinds based on caller action (retry, not found, invalid input) over dependency origin.
-- Make context capture low-friction and consistent at module boundaries.
+- Define error semantics, visibility, and layers before choosing where to use `?`; map errors at module boundaries instead of forwarding internal dependency errors upward.
+- Design for two audiences: flat, actionable kinds based on caller action (retry, not found, invalid input) for machines, and low-friction, consistent diagnostic context for humans.
+- Treat public error enums as compatibility contracts; avoid frequent breaking changes and test critical failure paths.
 
-## Anti-Patterns
+## Anti-Pattern
 
 Origin-based enums that mirror dependencies and forward without context:
 
@@ -41,9 +31,9 @@ pub fn handle(req: Request) -> Result<Response, ServiceError> {
 }
 ```
 
-## Positive Patterns
+## Positive Pattern
 
-Actionable error kinds plus low-friction context at boundaries:
+Actionable error kinds with boundary context:
 
 ```rust
 #[derive(Debug, Clone, Copy)]

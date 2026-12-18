@@ -6,30 +6,9 @@ urls:
 
 # Orchestration
 
-## Goals
-
-- Keep complex flows readable and testable.
-- Separate sequencing from implementation details.
-
 ## Guidance
 
-- For a complex flow, expose one obvious executor entry point.
-- Use either a package-level function (`Run`/`Execute`) or an object method, based on package style.
-- Keep constructor-time wiring in one place (dependencies, background loops, shutdown callbacks).
-- In orchestration flows, add one short comment line for each stage to state intent and improve scanability.
-- Keep all helper methods unexported and focused on one operation each.
-- Keep orchestration thin: handle order, branching, and error mapping only.
-- Keep capability methods single-purpose and testable.
-- When a package mixes distinct responsibilities, split along domain seams rather than by file size.
-- Convert errors at HTTP/GRPC boundaries, not in core logic.
-
-## Review Bullets
-
-- Is there exactly one obvious entry point for this flow?
-- Are helper operations small enough to test independently?
-- Is constructor-time wiring explicit for background workers and shutdown paths?
-- Does each orchestration stage include a short intent comment?
-- Does the executor only coordinate, instead of doing all details itself?
-- Can you read the primary `Run`/`Execute` flow top-to-bottom as a story?
-- Is every package boundary justified by a distinct responsibility, not file size?
-- Is error conversion happening at request boundaries only?
+- Expose one obvious executor entry point for a complex flow—either a package-level function (`Run`/`Execute`) or a method matching package style—so the flow reads top-to-bottom as a story.
+- Keep orchestration thin: coordinate order, branching, and error mapping, delegating work to unexported single-purpose capability helpers that can be tested independently.
+- Add a short stage-intent comment per orchestration step to improve scanability.
+- Centralize constructor-time wiring for dependencies, background loops, and shutdown callbacks in one path.

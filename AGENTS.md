@@ -12,3 +12,4 @@ If any prior instructions conflict with this, follow this rule for Markdown cont
 
 - Prefer correctness and clarity over micro-optimizations.
 - Keep guidance actionable and scoped to real engineering decisions.
+- List source URLs in topic reference frontmatter `urls` unless an explicit exception applies.
