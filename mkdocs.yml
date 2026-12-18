@@ -13,22 +13,22 @@ nav:
   - Acknowledgements: ACKNOWLEDGEMENTS.md
   - Friendly Python:
       - Friendly Python: friendly-python/SKILL.md
-      - API Design: friendly-python/references/api-design.md
-      - CLI Argparse: friendly-python/references/cli-argparse.md
       - Error Handling: friendly-python/references/error-handling.md
+      - API Design: friendly-python/references/api-design.md
       - Extension Architecture: friendly-python/references/extension-architecture.md
       - OOP Design: friendly-python/references/oop-design.md
+      - Reuse & Composition: friendly-python/references/reuse-composition.md
       - Portability & Pythonic: friendly-python/references/portability-pythonic.md
       - Python Conventions: friendly-python/references/python-conventions.md
       - Testing: friendly-python/references/testing.md
       - Application Architecture: friendly-python/references/application-architecture.md
       - Kill AI Slop: friendly-python/references/kill-ai-slop.md
-      - Reuse & Composition: friendly-python/references/reuse-composition.md
+      - CLI Argparse: friendly-python/references/cli-argparse.md
       - Review Checklist: friendly-python/references/review-checklist.md
   - Fast Rust:
       - Fast Rust: fast-rust/SKILL.md
-      - Compilation Optimization: fast-rust/references/compilation-optimization.md
       - Error Design: fast-rust/references/error-design.md
+      - Compilation Optimization: fast-rust/references/compilation-optimization.md
       - Type Exercise: fast-rust/references/type-exercise.md
   - Modular Go:
       - Modular Go: modular-go/SKILL.md

@@ -13,23 +13,23 @@ This file is Markdown-first for clean parsing. For human-friendly reading, use t
 
 ## Friendly Python references (Markdown)
 
-- [API design](https://raw.githubusercontent.com/psiace/skills/main/skills/friendly-python/references/api-design.md): Guidance for shaping Python APIs.
-- [Application architecture](https://raw.githubusercontent.com/psiace/skills/main/skills/friendly-python/references/application-architecture.md): Layered transport, orchestration, domain, and infrastructure boundaries.
-- [CLI argparse](https://raw.githubusercontent.com/psiace/skills/main/skills/friendly-python/references/cli-argparse.md): Argparse patterns and conventions.
 - [Error handling](https://raw.githubusercontent.com/psiace/skills/main/skills/friendly-python/references/error-handling.md): Narrow try blocks, specific exceptions, and context preservation.
+- [API design](https://raw.githubusercontent.com/psiace/skills/main/skills/friendly-python/references/api-design.md): Guidance for shaping Python APIs.
 - [Extension architecture](https://raw.githubusercontent.com/psiace/skills/main/skills/friendly-python/references/extension-architecture.md): Plugin systems and extension points.
-- [Kill AI slop](https://raw.githubusercontent.com/psiace/skills/main/skills/friendly-python/references/kill-ai-slop.md): Remove redundant validation boilerplate, leaked internals, and placeholder failure handling.
 - [OOP design](https://raw.githubusercontent.com/psiace/skills/main/skills/friendly-python/references/oop-design.md): Practical object modeling.
+- [Reuse and composition](https://raw.githubusercontent.com/psiace/skills/main/skills/friendly-python/references/reuse-composition.md): Composition-oriented design.
 - [Portability and Pythonic style](https://raw.githubusercontent.com/psiace/skills/main/skills/friendly-python/references/portability-pythonic.md): Cross-platform behavior and idioms.
 - [Python conventions](https://raw.githubusercontent.com/psiace/skills/main/skills/friendly-python/references/python-conventions.md): Explicit signatures, stable returns, naming, package APIs, and resources.
-- [Reuse and composition](https://raw.githubusercontent.com/psiace/skills/main/skills/friendly-python/references/reuse-composition.md): Composition-oriented design.
-- [Review checklist](https://raw.githubusercontent.com/psiace/skills/main/skills/friendly-python/references/review-checklist.md): Code review focus areas.
 - [Testing](https://raw.githubusercontent.com/psiace/skills/main/skills/friendly-python/references/testing.md): Test scope, isolation, structure, and time control.
+- [Application architecture](https://raw.githubusercontent.com/psiace/skills/main/skills/friendly-python/references/application-architecture.md): Layered transport, orchestration, domain, and infrastructure boundaries.
+- [Kill AI slop](https://raw.githubusercontent.com/psiace/skills/main/skills/friendly-python/references/kill-ai-slop.md): Remove redundant validation boilerplate, leaked internals, and placeholder failure handling.
+- [CLI argparse](https://raw.githubusercontent.com/psiace/skills/main/skills/friendly-python/references/cli-argparse.md): Argparse patterns and conventions.
+- [Review checklist](https://raw.githubusercontent.com/psiace/skills/main/skills/friendly-python/references/review-checklist.md): Code review focus areas.
 
 ## Fast Rust references (Markdown)
 
-- [Compilation optimization](https://raw.githubusercontent.com/psiace/skills/main/skills/fast-rust/references/compilation-optimization.md): Build times and incremental workflow.
 - [Error design](https://raw.githubusercontent.com/psiace/skills/main/skills/fast-rust/references/error-design.md): Error types, context, and ergonomics.
+- [Compilation optimization](https://raw.githubusercontent.com/psiace/skills/main/skills/fast-rust/references/compilation-optimization.md): Build times and incremental workflow.
 - [Type exercise](https://raw.githubusercontent.com/psiace/skills/main/skills/fast-rust/references/type-exercise.md): Type-driven design practice.
 
 ## Modular Go references (Markdown)
