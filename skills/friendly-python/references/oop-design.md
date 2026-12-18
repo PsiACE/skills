@@ -5,26 +5,20 @@ urls:
 
 # OOP Design
 
-## Goals
-
-- Construction paths should be explicit and unambiguous.
-- Avoid leaking internal mechanics to callers.
-
 ## Guidance
 
-- Avoid piling mutually exclusive flags in `__init__`.
+- Keep construction paths explicit and unambiguous; avoid piling mutually exclusive flags into `__init__`.
 - Use `@classmethod` or standalone factories for alternate construction.
-- Prefer explicit fields; use descriptors when you need DRY plus IDE hints.
-- Avoid exposing metaclasses or internal registries to users.
+- Prefer explicit fields; use descriptors when you need DRY field behavior with IDE hints.
+- Avoid exposing metaclasses or internal registries to callers.
 
 ## Example
 
-Multiple switches in `__init__` quickly become unclear:
+Multiple mode switches in `__init__` obscure construction:
 
 ```python
 class Settings:
-    ...
-    def __init__(self, **kwargs, from_env=False, from_file=None):
+    def __init__(self, from_env=False, from_file=None, **kwargs):
         if from_env:
             self._load_from_env()
         elif from_file:
@@ -34,7 +28,7 @@ class Settings:
                 setattr(self, k, v)
 ```
 
-Descriptors make configuration explicit without hiding behavior:
+Descriptors make configuration fields explicit without hiding behavior:
 
 ```python
 class ConfigItem:
@@ -47,21 +41,8 @@ class ConfigItem:
             return self
         return instance._data[self.name] or os.getenv(self.env_name)
 
-# Usage
+
 class Settings:
     db_url = ConfigItem()
     db_password = ConfigItem()
-    ...
-```
-
-```python
-class Settings:
-
-    db_user = ConfigItem()
-
-    @ConfigItem
-    def db_password(self, value):
-        if len(value) < 8:
-            raise ValueError("Password must be at least 8 characters")
-        return value
 ```

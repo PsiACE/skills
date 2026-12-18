@@ -5,40 +5,30 @@ urls:
 
 # CLI Design with argparse
 
-## Goals
-
-- Separate structured input parsing from business logic.
-- Keep subcommands extensible and testable.
-
 ## Guidance
 
-- Parse arguments in one layer, execute logic in another.
-- Organize subcommands as classes or a registry.
-- Instantiate command objects during parsing to inject context.
+- Separate structured argument parsing from business logic so subcommands stay extensible and testable.
+- Organize subcommands as classes or a registry; instantiate command objects during parsing to bind handlers and inject context.
 - Provide defaults and help text for common paths.
 
 ## Example
 
-Define commands as classes with explicit arguments:
-
 ```python
 class Command:
-    """Base class"""
     def add_arguments(self, parser):
-        pass  # Optional: no arguments
+        pass
+
 
 class GreetCommand(Command):
-    """greet command"""
+    name = "greet"
+
     def add_arguments(self, parser):
-        parser.add_argument('-n', '--name', default='John Doe', help='name of the person to greet')
-```
+        parser.add_argument("-n", "--name", default="John Doe", help="name of the person to greet")
 
-Register subcommands and bind handlers:
 
-```python
-for name, command in subcommands.items():
-    cmd_instance = command()
-    subparser = subparsers.add_parser(cmd_instance.name)
-    subparser.set_defaults(handle=cmd_instance.handle)
-    cmd_instance.add_arguments(subparser)
+for command in subcommands.values():
+    cmd = command()
+    subparser = subparsers.add_parser(cmd.name)
+    subparser.set_defaults(handle=cmd.handle)
+    cmd.add_arguments(subparser)
 ```

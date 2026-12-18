@@ -5,42 +5,29 @@ urls:
 
 # Reuse and Composition
 
-## Goals
-
-- Balance reuse with readability.
-- Avoid unnecessary layers.
-
 ## Guidance
 
-- Prefer thin wrappers and composition.
-- Use existing extension points before inventing new ones.
-- Preserve error context; avoid double serialization.
+- Balance reuse with readability; avoid unnecessary wrapper layers.
+- Prefer thin wrappers and composition, using existing library extension points before inventing new ones.
+- Preserve error context and avoid double serialization.
 
 ## Example
 
-Use requests' auth hook instead of duplicating request logic:
+Hook into `requests.auth.AuthBase` instead of wrapping the entire HTTP client:
 
 ```python
-class AuthBase:
-    """Base class that all auth implementations derive from"""
+from requests.auth import AuthBase
 
-    def __call__(self, r):
-        raise NotImplementedError("Auth hooks must be callable.")
-```
 
-```python
 class VolcAuth(AuthBase):
     def __init__(self, service_info, credentials):
         self.service_info = service_info
         self.credentials = credentials
 
     def __call__(self, r):
-        # new_sign omitted
         new_sign(r, self.service_info, self.credentials)
         return r
-```
 
-```python
-auth = VolcAuth(service_info, credentials)
-res = requests.post(url, json=body, auth=auth)
+
+res = requests.post(url, json=body, auth=VolcAuth(service_info, credentials))
 ```

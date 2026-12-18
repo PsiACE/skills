@@ -5,15 +5,9 @@ urls:
 
 # Testing Structure and Isolation
 
-## Goals
-
-- Make test scope and cost visible.
-- Keep failures deterministic and focused on owned behavior.
-
 ## Layout
 
-Mirror source paths for unit and integration tests. Name functional tests after
-the journey:
+Mirror source paths for unit and integration tests; name functional tests after the journey:
 
 ```text
 src/billing/_quotes.py
@@ -24,15 +18,10 @@ tests/functional/test_create_quote.py
 
 ## Guidance
 
-- Use unit tests for one behavior with controlled direct collaborators.
-- Use integration tests for adapter or wiring behavior.
-- Keep a small set of functional tests for critical journeys.
-- Arrange state, perform one visible action, and assert observable outcomes.
-- Group tests by callable or object when it improves navigation.
-- Name values by role or state; avoid numbered names.
-- Do not assert global database counts when tests can run concurrently.
-- Inject clocks into units. Freeze time around setup and invocation in broader
-  tests when injection is impractical.
+- Match scope to risk: unit tests for one behavior with controlled direct collaborators, integration tests for adapter or wiring behavior, and a small set of functional tests for critical journeys.
+- Arrange state, perform one visible action, and assert observable outcomes; add a separate test per failure contract rather than combining branches in one method.
+- Group tests by callable or object when it aids navigation; name values by role or state instead of numbered names.
+- Keep tests parallel-safe and deterministic: avoid global database counts, inject clocks into units, and freeze time around setup and invocation in broader tests when injection is impractical.
 
 ## Example
 
@@ -54,12 +43,3 @@ class TestCalculateQuote:
 
         assert total == Decimal("4.50")
 ```
-
-The blank lines expose arrange, act, and assert without comments. Add a separate
-test for each failure contract rather than combining branches in one method.
-
-## Review Questions
-
-- Is this the narrowest scope that catches the regression?
-- Would the test pass in parallel and at any wall-clock time?
-- Does its name describe behavior rather than implementation?

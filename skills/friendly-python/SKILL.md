@@ -5,13 +5,7 @@ description: Practical guidance for writing, refactoring, and reviewing friendly
 
 # friendly-python
 
-Concise guidance for writing friendly Python code that is clear, maintainable, and easy to extend.
-
-## Purpose and Triggers
-
-- Use when writing new code, refactoring, reviewing, or designing public APIs/CLIs.
-- Prefer clarity and maintainability over micro-optimizations.
-- Python or files with `.py`.
+Concise guidance for writing, refactoring, and reviewing Python (`.py`) code, public APIs, and CLIs.
 
 ## Decision Order
 
@@ -22,29 +16,23 @@ Concise guidance for writing friendly Python code that is clear, maintainable, a
 
 ## Workflow
 
-1. Locate the relevant topic below.
-2. Apply the guidance and examples.
-3. Review against [references/review-checklist.md](references/review-checklist.md).
+1. Locate the relevant topic below and apply its guidance and examples.
+2. Review against [references/review-checklist.md](references/review-checklist.md).
 
 ## Topics
 
 | Topic | Guidance | Reference |
 | --- | --- | --- |
 | Principles | Correctness first, clarity next, performance last | [references/principles.md](references/principles.md) |
-| Error Handling | Catch only what you can handle; preserve context | [references/error-handling.md](references/error-handling.md) |
+| Error Handling | Narrow `try` blocks; catch specific exceptions; preserve context | [references/error-handling.md](references/error-handling.md) |
 | API Design | Defaults and a simple entry point; hide internal wiring | [references/api-design.md](references/api-design.md) |
 | Extension Architecture | Centralize extension points and change locations | [references/extension-architecture.md](references/extension-architecture.md) |
 | OOP Design | Clear constructors; avoid mode switches in `__init__` | [references/oop-design.md](references/oop-design.md) |
 | Reuse & Composition | Prefer thin wrappers and composition | [references/reuse-composition.md](references/reuse-composition.md) |
 | Portability & Pythonic | Avoid copying other language patterns; be Pythonic | [references/portability-pythonic.md](references/portability-pythonic.md) |
-| Python Conventions | Keep signatures, naming, package APIs, and resources explicit | [references/python-conventions.md](references/python-conventions.md) |
+| Python Conventions | Explicit signatures, stable returns, naming, package APIs, and resources | [references/python-conventions.md](references/python-conventions.md) |
 | Testing | Match test scope, isolation, structure, and time control to behavior | [references/testing.md](references/testing.md) |
 | Application Architecture | Separate transport, orchestration, domain logic, and infrastructure | [references/application-architecture.md](references/application-architecture.md) |
 | Kill AI Slop | Remove redundant validation, leaked internals, and placeholder failure handling | [references/kill-ai-slop.md](references/kill-ai-slop.md) |
 | CLI Argparse | Separate parsing from execution; structure subcommands | [references/cli-argparse.md](references/cli-argparse.md) |
 | Review | Review checklist for code quality | [references/review-checklist.md](references/review-checklist.md) |
-
-## References
-
-- Topic files must list source URLs in frontmatter `urls` unless an explicit
-  exception applies.
